@@ -1,1 +1,1 @@
-[redes.pdf](https://github.com/manuelegomez/Imagenes/files/11824550/redes.pdf)
+[Redes Sociales Periferia.pdf](https://github.com/manuelegomez/Imagenes/files/11824630/Redes.Sociales.Periferia.pdf)
